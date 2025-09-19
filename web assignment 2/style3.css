@@ -1,0 +1,52 @@
+body {
+    font-family: Arial, sans-serif;
+    color: #333;
+    background-color: #f9f9f9;
+    margin: 0;
+    padding: 0;
+}
+
+.header-section {
+    background-color: #004080;
+    padding: 15px 30px;
+}
+
+.nav {
+    display: flex;
+    gap: 20px;
+}
+
+.nav-link {
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.nav-link:hover {
+    color: #ffcc00;
+    text-decoration: underline;
+}
+
+.welcome-section, .about-section {
+    padding: 40px 20px;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.footer-section {
+    background-color: #00264d;
+    color: #ccc;
+    text-align: center;
+    padding: 10px;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+}
+
+.team-photo {
+    width: 300px;
+    height: auto;
+    border-radius: 12px;
+    margin-top: 20px;
+    display: block;
+}
